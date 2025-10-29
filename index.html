@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Simple Database</title>
+
+    <style>body{text-align: center;}
+        #enterDetails{
+            float: left;
+            width: 50%;
+            background-color: darkslategray;
+            color: floralwhite;
+        }
+        #findDetails{
+            float: left;
+            width: 50%;
+            background-color: floralwhite;
+            color: darkslategray;
+        }
+        input{
+            width: 120px;
+        }
+
+    </style>
+</head>
+<body>
+    <div id="enterDetails">
+        <h1>Enter Details</h1>
+        <h4>ID</h4>
+        <input type="text" id="enterID">
+        <h4>Name</h4>
+        <input type="text" id="enterName">
+        <h4>Age</h4>
+        <input type="number" id="enterAge"> <br><br>
+
+        <button id="insert">INSERT</button>
+        <button id="update">UPDATE</button>
+        <button id="remove">REMOVE</button> <br><br>
+    </div>
+
+    <div id="findDetails">
+        <h1>Find by ID</h1>
+        <h4>ID</h4>
+        <input type="text" id="findID"> <br><br>
+        <button id="find">FIND</button>
+
+        <h3 id="findName" type="text"></h3>
+        <h3 id="findAge" type="text"></h3> <br><br>
+    </div>
+    <script type="module" src="index.js"></script>
+</body>
+</html>
